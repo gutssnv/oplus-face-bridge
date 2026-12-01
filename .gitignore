@@ -1,2 +1,4 @@
 /target/
 /dist/
+/deploy/vendor/bin/
+/deploy/vendor/lib64/
