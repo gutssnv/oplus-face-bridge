@@ -1,0 +1,10 @@
+[package]
+name = "face-bridge-service"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "face-bridge-service"
+path = "src/main.rs"
+
+[dependencies]

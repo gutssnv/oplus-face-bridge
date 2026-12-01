@@ -1,0 +1,4 @@
+on post-fs-data
+    mkdir /data/vendor_de/0/facedata 0700 system system
+    chown system system /data/vendor_de/0/facedata
+    chmod 0700 /data/vendor_de/0/facedata
